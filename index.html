@@ -125,16 +125,18 @@
       font-size: 15px;
       line-height: 1.9;
     }
-    .hero-art { position: relative; z-index: 1; width: 100%; max-height: 300px; }
-    .hero-art .water { fill: #79b7ae; }
-    .hero-art .land { fill: #c9d9c4; }
-    .hero-art .sun { fill: #f0ce84; }
-    .hero-art .tree { fill: #428577; }
-    .hero-art .trunk { fill: #93785e; }
-    .hero-art .house { fill: #fffdf7; stroke: #b6d2c4; stroke-width: 2; }
-    .hero-art .roof { fill: #c36b4d; }
-    .hero-art .window { fill: #9dc9c2; }
-    .hero-art .wave { fill: none; stroke: #e4f0e8; stroke-width: 3; opacity: .8; }
+    .hero-art {
+      position: relative;
+      z-index: 1;
+      display: block;
+      width: 100%;
+      height: 300px;
+      border: 1px solid rgb(255 253 247 / 42%);
+      border-radius: 2px;
+      object-fit: cover;
+      object-position: center 52%;
+      box-shadow: 0 18px 36px rgb(9 45 50 / 22%);
+    }
     .hero-link {
       display: inline-flex;
       gap: 10px;
@@ -351,7 +353,7 @@
       .nav { gap: 11px; }
       .nav a { font-size: 10px; }
       .hero { min-height: 0; grid-template-columns: 1fr; gap: 4px; margin-top: 16px; padding: 34px 28px 22px; }
-      .hero-art { width: min(100%, 410px); max-height: 220px; justify-self: center; }
+      .hero-art { width: min(100%, 410px); height: 220px; justify-self: center; }
       .photo-section { padding-top: 42px; }
       .photo-banner img { height: clamp(125px, 34vw, 190px); }
       .photo-card img { height: 215px; }
@@ -418,37 +420,7 @@
         <p>学びの場、公園、公共施設、地域の交通。浦安市の暮らしを支える情報を、公式統計や市の案内からまとめました。</p>
         <a class="hero-link" href="#schools">浦安のまちを見てみる</a>
       </div>
-      <svg class="hero-art" viewBox="0 0 520 300" role="img" aria-labelledby="art-title art-desc">
-        <title id="art-title">浦安のまちと水辺の風景</title>
-        <desc id="art-desc">建物、公園の木々、水辺と太陽を描いたイラスト</desc>
-        <circle class="sun" cx="420" cy="58" r="29"/>
-        <path class="land" d="M12 225c65-57 131-61 199-21 62-70 163-94 297-18v114H12z"/>
-        <path class="water" d="M12 252c82-22 150 16 237 3s170-27 259-4v49H12z"/>
-        <path class="wave" d="M40 271c44-12 75 13 119 1m80 2c44-12 75 13 119 1m53-4c28-7 48 7 76 1"/>
-        <g transform="translate(78 92)">
-          <path class="roof" d="m0 54 62-45 63 45v12H0z"/>
-          <path class="house" d="M12 62h101v91H12z"/>
-          <path class="window" d="M27 77h20v21H27zm47 0h20v21H74zm-47 35h20v24H27zm47 0h20v24H74z"/>
-          <path class="house" d="M47 120h22v33H47z"/>
-        </g>
-        <g transform="translate(273 111)">
-          <path class="roof" d="m0 41 50-35 52 35v10H0z"/>
-          <path class="house" d="M10 49h83v81H10z"/>
-          <path class="window" d="M23 63h18v18H23zm39 0h18v18H62zm-39 31h18v18H23zm39 0h18v18H62z"/>
-        </g>
-        <g>
-          <path class="trunk" d="m193 237 8-65h10l9 65z"/>
-          <circle class="tree" cx="206" cy="160" r="31"/>
-          <circle class="tree" cx="187" cy="176" r="21"/>
-          <circle class="tree" cx="225" cy="178" r="22"/>
-        </g>
-        <g>
-          <path class="trunk" d="m430 242 7-51h9l8 51z"/>
-          <circle class="tree" cx="441" cy="181" r="25"/>
-          <circle class="tree" cx="425" cy="194" r="18"/>
-          <circle class="tree" cx="457" cy="197" r="18"/>
-        </g>
-      </svg>
+      <img class="hero-art" src="images/shin-urayasu-station.jpg" alt="JR京葉線新浦安駅の外観と駅前風景" width="640" height="480" loading="eager" decoding="async">
     </section>
 
     <section class="section photo-section" aria-labelledby="photos-title">
